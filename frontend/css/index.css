@@ -1,0 +1,122 @@
+/* RESET */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}
+
+/* FUNDO */
+body {
+    background: linear-gradient(to right, #f4f4f4, #e9e9ff);
+}
+
+/* HEADER */
+header {
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    background-color: rgb(73, 13, 151);
+    color: white;
+    padding: 12px;
+}
+
+/* MENU */
+nav {
+    display: flex;
+    gap: 20px;
+}
+
+nav a {
+    text-decoration: none;
+    border: 1px solid black;
+    padding: 5px 10px;
+    background-color: white;
+    color: black;
+    border-radius: 6px;
+    transition: 0.3s;
+}
+
+nav a:hover {
+    background-color: #ddd;
+}
+
+/* CONTAINER DOS LIVROS */
+#livros-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 30px;
+    padding: 40px;
+    max-width: 1200px;
+    margin: 0 auto;
+
+    justify-items: center;
+    align-items: start; /* 🔥 CORREÇÃO IMPORTANTE */
+}
+
+/* CARD */
+.livro-card {
+    background-color: white;
+    border-radius: 12px;
+    padding: 16px;
+    width: 100%;
+    max-width: 250px;
+    height: auto; /* 🔥 evita esticar */
+    
+    box-shadow: 0 6px 12px rgba(0,0,0,0.1);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: space-between; /* 🔥 deixa mais equilibrado */
+    
+    transition: 0.3s;
+}
+
+/* HOVER */
+.livro-card:hover {
+    transform: scale(1.05);
+    box-shadow: 0 10px 20px rgba(0,0,0,0.2);
+}
+
+/* IMAGEM */
+.livro-card img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+    object-position: center;
+    border-radius: 10px;
+    margin-bottom: 12px;
+}
+
+/* TÍTULO */
+.livro-card h3 {
+    color: rgb(73, 13, 151);
+    font-size: 1rem;
+    margin-bottom: 8px;
+    text-align: center;
+}
+
+/* PREÇO */
+.livro-card p {
+    font-weight: bold;
+    font-size: 1rem;
+    color: #333;
+    margin-bottom: 12px;
+}
+
+/* BOTÃO */
+.livro-card a {
+    text-decoration: none;
+    background-color: rgb(73, 13, 151);
+    color: white;
+    padding: 8px;
+    border-radius: 6px;
+    font-size: 0.9rem;
+    width: 100%;
+    text-align: center;
+    transition: 0.3s;
+}
+
+.livro-card a:hover {
+    background-color: #5d14b4;
+}

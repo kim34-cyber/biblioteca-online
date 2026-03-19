@@ -1,0 +1,83 @@
+/* RESET */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}
+
+/* FUNDO */
+body {
+    background: linear-gradient(to right, #f4f4f4, #e9e9ff);
+}
+
+/* CONTAINER */
+#container {
+    display: flex;
+    justify-content: center;
+    padding: 50px 20px;
+}
+
+/* CARD */
+.livro-detalhe {
+    display: flex;
+    flex-direction: row; /* 🔥 GARANTE lado a lado */
+    gap: 40px;
+    background-color: white;
+    border-radius: 15px;
+    padding: 30px;
+    max-width: 900px;
+    width: 100%;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.1);
+    align-items: center; /* 🔥 alinha verticalmente certinho */
+}
+
+/* IMAGEM */
+.livro-detalhe img {
+    width: 300px;
+    height: 400px;
+    object-fit: cover;
+    border-radius: 12px;
+}
+
+/* INFO */
+.livro-info {
+    display: flex;
+    flex-direction: column;
+    gap: 15px; /* 🔥 melhor que space-between */
+}
+
+/* TÍTULO */
+.livro-info h2 {
+    color: rgb(73, 13, 151);
+    font-size: 1.8rem;
+}
+
+/* DESCRIÇÃO */
+.livro-info p {
+    color: #333;
+    line-height: 1.5;
+}
+
+/* PREÇO */
+.livro-preco {
+    font-size: 1.5rem;
+    font-weight: bold;
+    color: #000;
+}
+
+/* BOTÃO */
+#btnExcluir {
+    background-color: red;
+    color: white;
+    border: none;
+    padding: 10px;
+    border-radius: 8px;
+    width: 200px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+#btnExcluir:hover {
+    background-color: darkred;
+}

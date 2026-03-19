@@ -1,0 +1,50 @@
+main {
+    position: absolute;
+    left: 50%;
+    top: 50%;
+    transform: translate(-50%, -50%);
+    border: 3px solid black;
+    padding: 60px 30px;
+    background-color: rgb(73, 13, 151);
+    color: white;
+}
+
+form {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+textarea {
+    width: 100%;       /* Ocupa a largura disponível no card */
+    height: 150px;     /* Define uma altura inicial generosa */
+    resize: vertical;  /* Permite aumentar só para baixo para não "explodir" o card pros lados */
+}
+input[type="text"], 
+input[type="number"] {
+    width: 100%;            /* Largura igual ao textarea */
+    height: 40px;           /* Altura para ficar "gordinho" */
+    margin-bottom: 20px;    /* Espaço para não grudar no de baixo */
+    padding: 0 15px;        /* só lateral, fica mais centralizado */
+    border: none;           /* Tirei a borda preta padrão */
+    box-sizing: border-box; /* Impede de vazar do card */
+}
+#btnCriar {
+    margin-top: 50px; 
+    padding: 12px 30px;
+    background-color: white;
+    color: rgb(73, 13, 151);
+    border-radius: 8px;
+    cursor: pointer;
+    font-weight: bold;
+    border: none;
+    text-transform: uppercase;
+    transition: 0.3s; /* Adicione isso para o efeito hover ficar suave */
+    
+}
+
+/* --- Efeito ao passar o mouse por cima (Hover) --- */
+#btnCriar:hover {
+    background-color: #e0e0e0; /* Muda o fundo para um cinza bem claro */
+    transform: translateY(-2px); /* Faz o botão dar um leve 'pulinho' para cima */
+    box-shadow: 0 6px 8px rgba(0, 0, 0, 0.2); /* Aumenta a sombra no hover */
+}
